@@ -47,10 +47,4 @@ Software developer working with .NET (Framework and Core) and Go, and Oracle DBA
         src="https://api.iconify.design/devicon-plain/vscodium.svg?color=%238B5CF6&height=64" height="64" alt="VSCodium"
         title="VSCodium" /></td>
   </tr>
-  <tr>
-    <th align="left">AI Agents</th>
-    <td><img src="https://api.iconify.design/thesvg/nousresearch-hermes.svg?color=%238B5CF6&height=64" height="64"
-        alt="Hermes Agent" title="Hermes Agent" /> &nbsp; <img src="https://api.iconify.design/simple-icons/claude.svg?color=%238B5CF6&height=64" height="64"
-        alt="Claude" title="Claude" /></td>
-  </tr>
 </table>
